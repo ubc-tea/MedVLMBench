@@ -168,6 +168,12 @@ data/*
 !data/FairVLMed10k/
 data/FairVLMed10k/*
 !data/FairVLMed10k/*.csv
+!data/MedXpertQA/
+data/MedXpertQA/*
+!data/MedXpertQA/*.jsonl
+!data/OmniMedVQA/
+data/OmniMedVQA/*
+!data/OmniMedVQA/*.jsonl
 pretrained_models/
 log/
 pretrained/
